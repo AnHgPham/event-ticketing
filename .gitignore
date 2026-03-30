@@ -1,0 +1,16 @@
+# Session files
+sessions/
+
+# Config files (nếu chứa thông tin nhạy cảm)
+# config/config.php
+# config/config_github.php
+# config/config_google.php
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
